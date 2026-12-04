@@ -1,0 +1,8 @@
+# Tested with Python 3.11-3.13. scikit-learn and pandas are pinned because
+# the reported numbers were produced with these exact versions.
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+jupyter>=1.0
